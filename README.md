@@ -380,26 +380,6 @@ pip install torch pandas matplotlib seaborn scikit-learn jupyter
 4. For the CNN notebook, allow KaggleHub to download the dataset and upload an image when prompted.
 5. Review the plots, predictions, and evaluation outputs.
 
-## Suggested Repository Structure
-
-```text
-Deep-Learning-Projects/
-│
-├── README.md
-│
-├── ANN/
-│   └── ANN (1).ipynb
-│
-├── CNN/
-│   └── CNN.ipynb
-│
-└── Transformer/
-    └── TRANSFORMER.ipynb
-```
-
-You can rename `ANN (1).ipynb` to `ANN.ipynb` if you prefer a cleaner filename. Update the folder and file names in this example to match your actual GitHub repository.
-
----
 
 # Learning Outcomes
 
@@ -409,15 +389,3 @@ Through these three notebooks, the collection demonstrates:
 - **CNN:** convolution, pooling, feature extraction, image preprocessing, data augmentation, dropout, sigmoid-based binary classification, and image-model evaluation.
 - **Transformer:** tokenization, embeddings, positional information, query-key-value projections, scaled dot-product causal attention, residual connections, layer normalization, next-token training, and autoregressive sampling.
 
-# Limitations and Scope
-
-- The ANN experiment uses a synthetic two-dimensional dataset. It is intended for understanding classification behaviour, not as a real-world application benchmark.
-- The CNN experiment is limited to the two classes in the downloaded dataset and is trained for 10 epochs. Its real-world performance must be assessed on suitable unseen images.
-- The Transformer is trained on one short sentence with a vocabulary of 13 tokens. Its generated text and evaluation metrics should be treated only as an educational demonstration, not as evidence of general language understanding.
-- The notebooks do not show a common deployment pipeline or a shared application connecting the three models.
-
----
-
-## Project Status
-
-These are independent educational and experimental deep learning notebooks. They demonstrate core architectures and workflows for ANN classification, CNN-based image classification, and Transformer-based next-token prediction.
